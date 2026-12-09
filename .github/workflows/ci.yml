@@ -1,4 +1,5 @@
 name: CI
+run-name: Validate ${{ github.ref_name }} (${{ github.event_name }})
 on:
   push: { branches: [main] }
   pull_request:
